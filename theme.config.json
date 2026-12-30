@@ -96,14 +96,24 @@
     ]
   },
   "screenshot": {
-    "source": "",
-    "size": [1080, 644],
-    "redactions": [],
+    "source": "C:/Users/16704/AppData/Local/Temp/image.25beb18859.png",
+    "size": [1080, 645],
+    "redactions": [
+      {"rect": [870, 0, 971, 30], "fill": "frame"},
+      {"line": [870, 31, 971, 31], "fill_pixel": [400, 31]},
+      {"rect": [838, 36, 1052, 62], "fill": "toolbar"},
+      {"rect": [40, 65, 620, 93], "fill": "toolbar"}
+    ],
+    "avatar_row_fill": {
+      "source_x": 1032,
+      "y_range": [106, 136],
+      "target_x_range": [1039, 1069]
+    },
     "output_size": [1280, 800],
     "fit": "stretch"
   },
   "store_assets": {
-    "background": "#DFD5C4",
+    "background": "#D0BEB0",
     "intro_kicker": "A GROUNDED VINTAGE PALETTE",
     "intro_title": "Umber Atlas Theme",
     "intro_subtitle": "Deep umber, dusty mauve and a warm oat page.",

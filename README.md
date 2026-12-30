@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vaxicy/umber-atlas-theme/main/store-assets/promo/1400x560.png" alt="Umber Atlas Theme promo" width="700">
+  <img src="https://raw.githubusercontent.com/vaxicy/umber-atlas-theme/main/store-assets/promo/1400x560.png?v=1" alt="Umber Atlas Theme promo" width="700">
 </p>
 
 ## Overview
@@ -62,7 +62,7 @@ Umber Atlas is a vintage, grounded palette: a deep umber frame, a dusty mauve to
 | `manifest.json` | Theme definition |
 | `logo/logo.png` | 128×128 store icon |
 | `store-assets/` | Store screenshots and promo tiles |
-| `scripts/` | Regeneration helpers |
+| `theme.config.json` | Palette, screenshot redaction and store asset settings |
 | `LICENSE` | Non-Commercial License |
 
 ## License
