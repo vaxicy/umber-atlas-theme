@@ -1,0 +1,125 @@
+{
+  "slug": "umber-atlas-theme",
+  "name": "Umber Atlas Theme",
+  "version": "1.0.0",
+  "description": "A vintage grounded Chrome theme with a deep umber frame, a mauve toolbar and a warm oat New Tab Page.",
+  "store_description": "Umber Atlas is a vintage Chrome theme with a deep umber frame, a dusty mauve toolbar and a warm oat New Tab Page. Sage and olive accents keep the palette grounded, while deep ink keeps tabs, bookmarks and icons readable. Solid colors only, no wallpaper.",
+  "overview": "Umber Atlas is a vintage, grounded palette: a deep umber frame, a dusty mauve toolbar and a warm oat page, with sage and olive accents drawn from an old field atlas.",
+  "github": {
+    "slug": "vaxicy/umber-atlas-theme",
+    "description": "A vintage grounded Chrome theme with a deep umber frame, a mauve toolbar and a warm oat New Tab Page."
+  },
+  "manifest": {
+    "theme": {
+      "colors": {
+        "frame": [67, 48, 37],
+        "frame_inactive": [117, 113, 72],
+        "toolbar": [170, 111, 127],
+        "tab_text": [31, 20, 14],
+        "tab_background_text": [230, 218, 197],
+        "tab_background_text_inactive": [183, 189, 140],
+        "bookmark_text": [31, 20, 14],
+        "toolbar_text": [31, 20, 14],
+        "toolbar_button_icon": [31, 20, 14],
+        "omnibox_background": [230, 218, 197],
+        "omnibox_text": [31, 20, 14],
+        "ntp_background": [230, 218, 197],
+        "ntp_text": [31, 20, 14],
+        "ntp_link": [67, 48, 37],
+        "ntp_header": [117, 113, 72],
+        "button_background": [117, 113, 72],
+        "button_background_secondary": [183, 189, 140]
+      },
+      "properties": {
+        "ntp_logo_alternate": 1,
+        "ntp_single_row_shortcuts": true
+      },
+      "color_scheme": "light",
+      "default_color_scheme": "light"
+    }
+  },
+  "palette": [
+    {"name": "Dusty Mauve", "hex": "#AA6F7F", "role": "Toolbar", "ink": "#1F140E"},
+    {"name": "Deep Umber", "hex": "#433025", "role": "Frame", "ink": "#E6DAC5"},
+    {"name": "Warm Oat", "hex": "#E6DAC5", "role": "New Tab page", "ink": "#1F140E"},
+    {"name": "Sage Leaf", "hex": "#B7BD8C", "role": "Secondary buttons", "ink": "#1F140E"},
+    {"name": "Olive Moss", "hex": "#757148", "role": "Buttons and accent", "ink": "#FFFFFF"},
+    {"name": "Deep Ink", "hex": "#1F140E", "role": "Text", "ink": "#E6DAC5"}
+  ],
+  "logo": {
+    "selected": "01",
+    "tokens": {
+      "umber": "#433025",
+      "mauve": "#AA6F7F",
+      "oat": "#E6DAC5",
+      "sage": "#B7BD8C",
+      "olive": "#757148",
+      "ink": "#1F140E"
+    },
+    "candidates": [
+      {
+        "id": "01",
+        "name": "atlas-compass",
+        "description": "An oat compass diamond with mauve and sage needles on umber",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><rect x='44' y='44' width='168' height='168' rx='24' fill='{umber}'/><path d='M128 62 L194 128 L128 194 L62 128 Z' fill='{oat}'/><path d='M128 78 L152 128 L128 118 L104 128 Z' fill='{mauve}'/><path d='M128 178 L152 128 L128 138 L104 128 Z' fill='{sage}'/><circle cx='128' cy='128' r='9' fill='{umber}'/></svg>"
+      },
+      {
+        "id": "02",
+        "name": "parchment-fold",
+        "description": "A folded field map with oat and sage panels on umber",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><rect x='44' y='44' width='168' height='168' rx='24' fill='{umber}'/><path d='M62 74 L128 62 L128 192 L62 180 Z' fill='{oat}'/><path d='M128 62 L194 76 L194 184 L128 192 Z' fill='{sage}'/><path d='M128 62 L164 68 L128 96 Z' fill='{mauve}'/><rect x='82' y='112' width='32' height='10' rx='5' fill='{mauve}'/></svg>"
+      },
+      {
+        "id": "03",
+        "name": "umber-arch",
+        "description": "An oat archway with mauve interior and sage horizon",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><rect x='44' y='44' width='168' height='168' rx='24' fill='{umber}'/><path d='M68 206 V126 a60 60 0 0 1 120 0 V206 Z' fill='{oat}'/><path d='M90 206 V130 a38 38 0 0 1 76 0 V206 Z' fill='{mauve}'/><rect x='68' y='180' width='120' height='26' fill='{sage}'/><circle cx='128' cy='118' r='12' fill='{oat}'/></svg>"
+      },
+      {
+        "id": "04",
+        "name": "meridian-globe",
+        "description": "A vintage globe with oat bands and a mauve meridian",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><defs><clipPath id='globeClip'><circle cx='128' cy='128' r='86'/></clipPath></defs><circle cx='128' cy='128' r='86' fill='{umber}'/><g clip-path='url(#globeClip)'><rect x='42' y='100' width='172' height='56' fill='{oat}'/><rect x='42' y='76' width='172' height='14' fill='{sage}'/><ellipse cx='128' cy='128' rx='28' ry='88' fill='{mauve}'/><circle cx='128' cy='128' r='10' fill='{umber}'/></g></svg>"
+      },
+      {
+        "id": "05",
+        "name": "field-sprig",
+        "description": "A sage botanical sprig with an oat stem and mauve bud",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><rect x='44' y='44' width='168' height='168' rx='24' fill='{umber}'/><path d='M122 204 L134 204 L136 84 L124 84 Z' fill='{oat}'/><path d='M128 174 C92 162 76 136 82 110 C112 118 132 142 128 174 Z' fill='{sage}'/><path d='M130 148 C164 134 180 108 174 84 C146 92 128 116 130 148 Z' fill='{sage}'/><circle cx='130' cy='78' r='16' fill='{mauve}'/></svg>"
+      },
+      {
+        "id": "06",
+        "name": "contour-strata",
+        "description": "Three layered contour bands in oat, sage and mauve",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><rect x='44' y='44' width='168' height='168' rx='24' fill='{umber}'/><path d='M62 88 C96 68 160 108 194 88 V120 C160 140 96 100 62 120 Z' fill='{oat}'/><path d='M62 126 C96 106 160 146 194 126 V158 C160 178 96 138 62 158 Z' fill='{sage}'/><path d='M62 164 C96 144 160 184 194 164 V196 C160 216 96 176 62 196 Z' fill='{mauve}'/></svg>"
+      }
+    ]
+  },
+  "screenshot": {
+    "source": "",
+    "size": [1080, 644],
+    "redactions": [],
+    "output_size": [1280, 800],
+    "fit": "stretch"
+  },
+  "store_assets": {
+    "background": "#DFD5C4",
+    "intro_kicker": "A GROUNDED VINTAGE PALETTE",
+    "intro_title": "Umber Atlas Theme",
+    "intro_subtitle": "Deep umber, dusty mauve and a warm oat page.",
+    "intro_footer": "Native Chrome interface · Solid colors · No wallpaper required",
+    "small": {
+      "title": "Umber Atlas",
+      "copy": "A vintage, grounded browser.",
+      "kicker": "CHROME THEME"
+    },
+    "wide": {
+      "title": "Umber<br>Atlas",
+      "copy": "Deep umber frame. Dusty mauve toolbar.<br>Warm oat page.",
+      "kicker": "CHROME THEME"
+    }
+  },
+  "paths": {
+    "upload_zip": "D:/迅雷下载/vibe coding/umber-atlas-theme-1.0.0.zip"
+  }
+}

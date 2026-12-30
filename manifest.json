@@ -1,0 +1,104 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Umber Atlas Theme",
+  "description": "A vintage grounded Chrome theme with a deep umber frame, a mauve toolbar and a warm oat New Tab Page.",
+  "icons": {
+    "128": "logo/logo.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [
+        67,
+        48,
+        37
+      ],
+      "frame_inactive": [
+        117,
+        113,
+        72
+      ],
+      "toolbar": [
+        170,
+        111,
+        127
+      ],
+      "tab_text": [
+        31,
+        20,
+        14
+      ],
+      "tab_background_text": [
+        230,
+        218,
+        197
+      ],
+      "tab_background_text_inactive": [
+        183,
+        189,
+        140
+      ],
+      "bookmark_text": [
+        31,
+        20,
+        14
+      ],
+      "toolbar_text": [
+        31,
+        20,
+        14
+      ],
+      "toolbar_button_icon": [
+        31,
+        20,
+        14
+      ],
+      "omnibox_background": [
+        230,
+        218,
+        197
+      ],
+      "omnibox_text": [
+        31,
+        20,
+        14
+      ],
+      "ntp_background": [
+        230,
+        218,
+        197
+      ],
+      "ntp_text": [
+        31,
+        20,
+        14
+      ],
+      "ntp_link": [
+        67,
+        48,
+        37
+      ],
+      "ntp_header": [
+        117,
+        113,
+        72
+      ],
+      "button_background": [
+        117,
+        113,
+        72
+      ],
+      "button_background_secondary": [
+        183,
+        189,
+        140
+      ]
+    },
+    "properties": {
+      "ntp_logo_alternate": 1,
+      "ntp_single_row_shortcuts": true
+    },
+    "color_scheme": "light",
+    "default_color_scheme": "light"
+  }
+}
